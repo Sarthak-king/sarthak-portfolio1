@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace with your deployed domain once live
+Sitemap: https://your-portfolio-domain.com/sitemap.xml
